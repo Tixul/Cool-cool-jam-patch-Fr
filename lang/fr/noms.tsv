@@ -1,0 +1,66 @@
+# clé du locuteur (CRC32 du nom japonais, voir out/noms.tsv produit par tools/lots.py ; variable {V…} telle quelle) <TAB> nom traduit (<= 13 caractères ; une variable compte 8)
+{V551F}	{V551F}
+{V54FB}	{V54FB}
+{V550D}	{V550D}
+DC772F0A	{V551F} & co
+DC431A7D	T.Bone
+9D13E834	Ranke
+9EF47D1D	Jeune homme
+99701E1A	Patron
+892AB7E7	Rago
+F6ADEFF6	Roud
+41F3480D	Message
+B6869843	Garçon
+063A91E5	Homme louche
+C19BDBD0	Femme
+48278168	Enfant
+535DA8DB	Jazzy Egg
+E671F6F3	Chiffon
+7C983060	Squelette
+C870CD16	Ivamy
+5A6DD0B0	Fillette
+A6A720E9	Kamio
+A870922C	Rime
+A98E6B33	2-small
+AA37FDDC	Puia
+106DA718	Animateur
+8E237B77	DJ Depth
+36A2C517	Aind
+584ECACD	Blus
+60A772FE	Fat-U
+3ECE7CBE	???
+D78B88B9	Loup-garou
+5650550E	Lis
+A0F191B1	Vieillard
+CD34F482	Musicien
+82CB5927	Gros homme
+2F08533A	Vendeur
+EC51580A	Kuro
+C46908E2	Doobee
+E5944759	Opératrice
+CFE5D0BC	Monstre ivre
+BD8E9A5A	Gil
+4933DE44	Liste rythmes
+6E672FFF	Petit garçon
+7E1715C8	Scratcheur A
+10C7787A	Kamio humain
+02082F98	Roud-Message
+44EB8DFA	Catalogue
+D9C2865F	DJ sp-Ed
+5DDD9F34	Session ?
+24E83E48	Roud-Chiffon
+723C0A7D	Foule
+9913F998	Liste batt.
+7E535C1F	Liste guitare
+59D498CA	Liste saxo
+93385ED4	Liste tromp.
+36B709C8	Liste basse
+26B0907D	Liste violon
+470F562A	Fantoma
+0A524336	Sabo
+98607BB1	Haru
+431E4651	NP-0290
+623AAEB0	Chien errant
+09666339	Chat errant
+CE6B2CD6	Spiri
+C81155A3	Minotauron

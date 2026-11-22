@@ -1,0 +1,312 @@
+# Textes hors dialogue : ADR <TAB> FR <TAB> options (L=n largeur max permise, pad = compléter)
+# Chaque ligne FR <= ligne JP (sauf L=), complétée par des espaces réels si le JP en avait.
+# --- saisie des noms / quiz
+0920F4	Votre nom?	place
+092108	Nom de l'autre?	place
+09211D	1re réponse?	place
+092133	2e réponse?	place
+09214A	3e réponse?	place
+092486	C'est correct?
+0924A5	    Oui   Non
+092731	Liaison coupée.
+# --- morceaux (ligne 1 = titre, ligne 2 = sous-titre)
+092A2F	DokiDoki Rock/	place
+092A5E	Star du rock/	place
+092A8D	Mikawaya Funk/	place
+092ABB	Poivre noir!/	place
+092AE5	Imite, imite/I-mi-te!!!!	place
+092B0A	Carte scratch/	place
+092B36	Mikawaya Fusion/	place
+092B62	DokiDoki Fusion/	place
+092B8E	DokiDoki Bossa/	place
+092BBC	Mikawaya Bossa/	place
+092BEA	DokiDoki Bossa2/	place
+092C17	Mikawaya Bossa2/	place
+092C44	DokiDoki Reggae/	place
+092C73	RA-TARI-RA/	place
+092C9F	Mikawaya Valse/	place
+092CCE	Tablier panda/	place
+092CF5	DokiDoki J-Pop/	place
+092D21	Pop-corn/	place
+092D51	Cuirassé Yamato/	place
+092D7C	Abarenbo Shogun/	place
+092DA8	Lac des cygnes/	place
+092DDC	Fleurs/	place
+092E18	Nouveau Monde/	place
+092E51	Camptown Races/	place
+092E88	Le châtaignier/	place
+092EBA	Greensleeves/	place
+092EEF	Sur les rails/	place
+092F26	Le musicien/	place
+092F5C	Lettre à Élise/	place
+092F92	Yankee Doodle/	place
+092FC5	L'ours du bois/	place
+092FFC	Eine kleine/Nachtmusik	place
+09302C	Hokkai Bon Uta/	place
+093062	9e symphonie/	place
+09309D	The Saints/Go Marching In	place
+0930D2	Rhapsodie/hongroise	place
+093104	Marche des/petits soldats	place
+093135	Orphée aux/Enfers	place
+09316B	Marche/militaire 1	place
+09319D	Hymne de la/République	place
+0931D2	Thème Godzilla/	place
+093209	Kitaro/le repoussant	place
+09323F	Yoshimune/Thème Abarenbo	place
+093265	Bem le monstre/	place
+093299	Panel Quiz/Attack 25	place
+# --- choix des instruments (session)
+093355	Quel instrument/veux-tu voir?
+0933AC	Choisis ton/instrument.
+0933DD	Choix des instr./à partir du 1P.
+0934F7	Cet instrument?//     Oui Non
+093576	Très simple,/pour débutants.	place
+0935A6	3 rythmes à part/très dur!	place
+0935CE	Comme un harmo-/nica: A souffle!	place
+0935F8	Levier + bouton/pour 4 notes.	place
+093629	Secoue en rythme/tout est groove	place
+093658	Tourne le levier/non-stop: dur!	place
+093685	Charge, tire,/tiens bon. Dur!	place
+0936AD	4 notes à jouer,/et respire bien!	place
+0936D8	Gratte le disque/comme un DJ!	place
+093703	En vrai, + gros./Assez dur.	place
+09372B	Proche guitare,/mais plus dur.	place
+093759	Surprise! On le/verra en jouant.	place
+093783	Instrument de/Roud. Facile.	place
+0937B2	Instrument de/T.Bone. Expert.	place
+0937DC	Instrument de/Rime. Exigeant.	place
+093809	Instrument de/Chiffon. Moyen.	place
+093834	Dada de Kamio./Facile, groove!	place
+09385B	Créé par Ivamy./Très simple.	place
+093887	Instrument de/Lis. Assez dur.	place
+0938B4	Instrument de/Rago. Pas aisé.	place
+0938E0	Instrument de/Fat-U&2-small	place
+093904	Instrument 1 de/Ranke. Dur.	place
+09392E	Instrument 2 de/Ranke. Dur.	place
+093958	Surprise! À/voir en jouant.	place
+0939EE	Ordre de jeu:/à partir du 1P.
+093B8A	Les noms, svp./à partir du 1P
+093CFA	Ordre, noms OK?//     Oui Non
+093DE4	Choisis tes/partenaires.
+093EB4	Ces partenaires?//     Oui Non
+# --- présentations des personnages
+093F34	Guitariste,/légende locale.	place
+093F5E	Squelette fou,/toujours à fond.	place
+093F8E	Fille cool qui/joue l'harmo.	place
+093FB6	Femme-chat/capricieuse.	place
+093FE1	Idole diablotine/et ses 2 fans.	place
+09400B	Homme-poisson/farceur, 5 ans.	place
+09403C	Duo de DJ/monstres lunés.	place
+094068	Humaine créée/par le Dr Stin.	place
+094097	Loup-garou ego/de Kurukuru Town	place
+0940C0	Petite sorcière/sournoise.	place
+0941EF	Les noms, svp./à partir du 1P
+094495	Noms OK?//     Oui Non
+09462C	Les noms, svp./à partir du 1P
+094657	Les noms, svp./à partir du 5P
+09485C	Autre joueur/prêt? Appuyez
+094886	Connexion.../Ne débranchez
+0948AF	Liaison ratée.
+0949CA	Vérifiez puis/pressez A.
+# --- noms d'instruments 0949EF-094A6D : relogés via la table de pointeurs 0x66D4 (pointeur = s-1)
+0949EF	GUITARE	L=11 ptr=66D4
+0949F9	BATTERIE	L=11 ptr=66D8
+094A01	HARMONICA	L=11 ptr=66DC
+094A0E	SAXOPHONE	L=11 ptr=66E0
+094A1B	MARACAS	L=11 ptr=66E4
+094A26	ORGUE BARB.	L=11 ptr=66E8
+094A35	VIOLON	L=11 ptr=66EC
+094A3F	TROMPETTE	L=11 ptr=66F0
+094A4A	SCRATCH	L=11 ptr=66F4
+094A55	CONTREBASSE	L=11 ptr=66F8
+094A63	BASSE ÉLEC.	L=11 ptr=66FC
+094A6D	? ? ? ?	L=11 ptr=6700
+095CF9	Connexion.../Ne débranchez!//B: arrêt forcé
+095FEF	Gt
+09601E	Bt
+09604D	Harm
+09607A	Sax
+0960A8	Mrc
+0960D6	Orgu
+096103	Vl
+096132	Trp
+096160	Scr
+09618E	CBss
+0961BB	Bsse
+# --- réglages
+096F62	Difficulté du/mode session.
+096FC4	Jauge rythme au/clap: oui, non?
+09701D	Règle la vitesse/des messages.
+09707E	Fin des réglages/et retour menu.
+# --- sauvegarde (fenêtre étroite)
+09E483	Sauver/partie?/OK=A/ANNUL=B
+09E4AD	Charger/partie?/OK=A/ANNUL=B
+09E4D7	Retour à/l'index?/OK=A/ANNUL=B
+09E503	Sauver/où?/OK=A/ANNUL=B
+09E537	DATA{V50D6}:/sauver?/OUI ou NON	L=13
+09E573	DATA{V50D6}/sauvée!/Appuie sur/A ou B	L=12
+09E5A3	Quitter le/jeu?/ OK/ ANNUL
+09E62E	Erreur de/sauvegarde/A(B)BUTTON
+09E654	Charger/quoi?/OK=A/ANNUL=B
+09E688	DATA{V50D6}:/charger?/OUI ou NON	L=13
+09E6C5	DATA{V50D6}/chargée!/Appuie sur/A ou B	L=12
+09E6F5	Aucune/donnée./Appuie sur/A ou B	L=10
+09E723	Retour au/jeu, OK?/ OK/ ANNUL
+09E7A3	Retour/démo?/ OK/ ANNUL
+# --- statut / membres
+09EB86	 Solo	L=5
+09EBBE	 Duo	L=5
+09EBF1	Ranke	L=7
+09ED0B	T.Bone	L=7
+09EE27	Roud	L=7
+09EF41	Rime	L=7
+09EFA6	Chiffon	L=7
+09F0C6	Rago	L=7
+09F1DF	Lis	L=7
+09F2CF	Fat-U	L=7
+09F33D	Kamio	L=7
+09F3A7	Ivamy	L=7
+09F548	LV1/--
+09F559	LV2/--
+09F56A	LV3/--
+09F57B	Clap
+09F589	Nb de/memb.
+09F59E	{V50D6}p.
+09F5AE	Basse	L=5
+09F5BB	LV1/Spidy	L=5
+09F5CF	LV2/Twist	L=5
+09F5E3	LV3/Hibix	L=5
+09F5F7	Batt.	L=5
+09F604	LV1/EZ-1	L=5
+09F618	LV2/FUJIN	L=5
+09F62C	LV3/WSing	L=5
+09F640	Guit.	L=5
+09F64D	LV1/Ice-P	L=5
+09F661	LV2/d-Amp	L=5
+09F675	LV3/Penta	L=5
+09F689	Saxo	L=5
+09F697	LV1/Swisp	L=5
+09F6AB	LV2/Solei	L=5
+09F6BE	LV3/Penta	L=5
+09F6D2	Tromp	L=5
+09F6DF	LV1/KeyFr	L=5
+09F6F1	LV2/Braso	L=5
+09F705	LV3/Brill	L=5
+09F719	Harmo	L=5
+09F727	Viol.	L=5
+09F736	LV1/Ouarc	L=5
+09F749	LV2/Accor	L=5
+09F75D	Scrat	L=5
+09F76C	Marac	L=5
+09F77A	Orgue	L=5
+09F789	LV1/PType	L=5
+09F79C	LV2/MK-2	L=5
+09F7AF	LV3/Maxi.	L=5
+# --- Dreamcast
+09F8B7	Reçois les/persos de/Dreamcast.
+09F8ED	Envoie les/Jara à la/Dreamcast.
+09F91F	Retour au/menu modes.
+09F99C	Recevoir les/persos de la/Dreamcast./ OK      ANNUL
+09FA5C	Vérifiez câble/et préparez la/Dreamcast./Appuie sur A
+09FACB	En attente..../Utilisez la/Dreamcast./ANNUL: BOUTON B
+09FB3C	Persos bien/reçus de la/Dreamcast!{W1}
+09FB68	Vous gagnez des/Jara en session!/Appuie sur A
+09FBCB	Erreur de/réception./Réessayer?/OK    ANNUL
+09FCEA	Gains   {V50D6}J
+09FD0A	Envoyer les/Jara à la/Dreamcast./OK    ANNUL
+09FDCF	Gains   0J
+09FDEC	Aucun Jara à/envoyer./Touche A	L=12
+09FE4F	Vérifiez câble/et préparez la/Dreamcast./ OK      ANNUL
+09FF0F	Jara envoyés/à la/Dreamcast!/Touche A	L=12
+09FF72	Envoi Dreamcast/impossible./Réessayer?/ OK      ANNUL
+# --- choix dans le jeu
+0A4B87	 /   Session!/   Sans session	L=16
+0AB502	 /   Rentrer/   Demi-tour	L=16
+# --- générique
+0AE00B	     ÉQUIPE	L=17
+0AE047	   RÉALISATION	L=17
+0AE084	T-NAGA.F	L=17
+0AE0B9	   CONCEPTION	L=17
+0AE0F6	TOMI-YAN!/Santé d'abord!/Ménagez-vous.	L=17
+0AE14C	  Producteur/   Soldat de 3e/ KEN"Bébé"OUAIS!	L=17
+0AE1CD	  PERSONNAGES	L=17
+0AE20B	Dessin du cœur/ /KANEKO GESSHOW	L=17
+0AE255	Dessin du soir/ /KOYASU YOSHIYUKI	L=17
+0AE2BF	    DÉCORS	L=17
+0AE2FE	Roi du charisme/ /   HAS	L=17
+0AE34B	Dessin rebelle	L=17
+0AE35D	YAMAMO	L=17
+0AE3B1	 OBJETS/   À L'ÉCRAN	L=17
+0AE401	Dessin à vie/ /KATAYAMA Junichi	L=17
+0AE46A	 PROGRAMMATION	L=17
+0AE4A6	Shibusawa/ La'C++/  Shin'ichirou	L=17
+0AE4F8	Nishikawa/ Nobotta	L=17
+0AE539	BIBLIO. CANNA/ TAKATSUKA Mari/ OKA Minori	L=17
+0AE59A	Yamanokuchi/ Conversion/  Dai	L=17
+0AE5E6	Junko Kasahara	L=17
+0AE622	Yamato/ J'en peux plus/  Yamato	L=17
+0AE691	     SON	L=17
+0AE6CD	SENDA Sonyo/Sans chat, bière/je meurs………	L=17
+0AE738	KOBAYASHI-san/ Gère Mikawaya.	L=17
+0AE75D	Larbin de Senda.	L=17
+0AE799	Q_JIROU/QQQQQQQQQQQQQQQQ	L=17
+0AE7BE	QQQQQQQQQQQQQQQQ	L=17
+0AE7FB	MAITARO/ (Capricorne, O)	L=17
+0AE841	KITAPY/Valet de Senda	L=17
+0AE881	A.Uchida/Pion de Senda	L=17
+0AE8C4	yone/ Chat de Senda	L=17
+0AE926	     LOGO	L=17
+0AE96E	NAO Q	L=17
+0AE9C2	 DESIGN PROMO	L=17
+0AEA00	Aya Miyanishi	L=17
+0AEA3B	KAWASE Yumiko	L=17
+0AEA70	ARAI Kenji	L=17
+0AEAC6	 ILLUS. PROMO	L=17
+0AEB05	GYOBU Ippei	L=17
+0AEB66	     MANUEL	L=17
+0AEBA5	ARAI Kenji	L=17
+0AEBDA	KAWASE Yumiko	L=17
+0AEC30	   PUBLICITÉ	L=17
+0AEC66	MADOKA YASUDA	L=17
+0AECC2	 CRÉDITS MUSIQUE	L=17
+0AED00	YOSHIMUNE	L=17
+0AED15	HYOUBANKI	L=17
+0AED4B	ABARENBOU	L=17
+0AED60	SHOUGUN, musique	L=17
+0AED99	musique KIKUCHI	L=17
+0AEDB3	SHUNSUKE	L=17
+0AEDE8	par TV ASAHI	L=17
+0AEE01	MUSIC CO.LTD.	L=17
+0AEE3C	Yamato (c)1974	L=17
+0AEE5D	paroles AKU Yu/musique MIYAGAWA	L=17
+0AEEA8	par YOMIURI-TV	L=17
+0AEEC2	ENTERPRISE	L=17
+0AEEF9	Godzilla (c)/Toho Music	L=17
+0AEF3F	Bem (c)/par TANAKA M.	L=17
+0AEF86	Panel Quiz/  Attack 25/par YAMASHITA T.	L=17
+0AEFD8	Kitaro (c)68/par Seven Seas/      Music	L=17
+0AF053	 "SU-KE-DA-CHI"	L=17
+0AF090	Faire un jeu,/ c'est dur!/    by Carib	L=17
+0AF0E4	Marky.T2000	L=17
+0AF11C	JE NE SERAI PEUT-/ÊTRE PAS LÀ… Y.K	L=17
+0AF16F	  ALLEZ LES REDS!/ NAOHIDE FUKADA	L=17
+0AF1C1	Junker/KEISUKE MUTOU/ "Maltais Omuta"	L=17
+0AF21A	"Misokatsu?"/ TSUGE Hirokazu	L=17
+0AF275	LA VIE, CE N'EST/ PAS UN JEU./  A-S(Visualize)	L=17
+0AF2D7	P.M.A.!!/ MASAOMI MIMA	L=17
+0AF31D	LA VIE, C'EST/COMME AU CINÉMA/         K.SAKAI	L=17
+0AF38B	"COOL COOL TOON"/   L'ÉQUIPE	L=17
+0AF48B	     MERCI/    D'AVOIR/     JOUÉ!	L=17
+# --- prologue
+0AF939	Voici l'histoire/un peu étrange…{W1}	L=16
+# --- menu de débogage (caché)
+09DE8C	Événement
+09DEBA	ID clap
+09DEE7	Débog. 0
+09DF19	Obj.{V50D6}
+09DF2E	Niv{V50D6}
+09DF4E	IDglob{V50D6}
+09DF66	FS{V50D6}
+09DF86	Glob{V50D6}
+09DF9D	Val{V50D6}
+09DFC1	Événem.  Objet/Clap      FS/Debug   Glob.
