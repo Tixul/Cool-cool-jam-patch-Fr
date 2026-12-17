@@ -20,7 +20,7 @@ introduction, tous les écrans du mode Session, les écrans d'aide des instrumen
 
 ## 1.1 Ce qu'il vous faut
 
-Le patch `patch/CoolCoolJam_FR_v1.0.ips`, et **votre propre** copie de la cartouche **japonaise**, non
+Le patch `patch/CoolCoolJam_FR_v1.0.1.ips`, et **votre propre** copie de la cartouche **japonaise**, non
 modifiée et sans en-tête. Aucune ROM n'est fournie ici. Vérifiez-la :
 
 | | |
@@ -55,7 +55,7 @@ Fabriquez une fois pour toutes une ROM patchée :
 - ou avec l'outil fourni (Python 3) :
 
   ```
-  python tools/ips.py apply "Cool Cool Jam (Japan).ngc" patch/CoolCoolJam_FR_v1.0.ips CoolCoolJam_FR.ngc
+  python tools/ips.py apply "Cool Cool Jam (Japan).ngc" patch/CoolCoolJam_FR_v1.0.1.ips CoolCoolJam_FR.ngc
   ```
 
 Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel que soit l'outil :
@@ -67,7 +67,9 @@ Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel
 | MD5 | `85a8e5573fddfe6bcce6460ce064bec1` |
 | SHA-1 | `d45b12e939d560cffa051b857e21b62dc5b34838` |
 
-## 1.4 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0)
+## 1.4 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0.1)
+
+**Nouveau en v1.0.1** : correction du fichier de patch seulement, la traduction ne change pas. La v1.0 laissait à l'outil de patch le soin de remplir une partie de la zone ajoutée (2 Mio → 4 Mio) avec des zéros ; certains outils la remplissent avec des FF, ce qui abîmait le jeu (lettres ou textes manquants). Le patch écrit maintenant tout lui-même. La ROM française obtenue est identique à celle de la v1.0 (mêmes empreintes).
 
 Vérifié à l'émulateur : écran titre et ses menus, introduction, début de l'histoire (saisie des noms,
 premières scènes), les 65 scènes de l'histoire lancées une à une (aucun japonais restant à l'écran),
